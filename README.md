@@ -4,7 +4,7 @@
   **A universal AI master prompt for ChatGPT, Claude, and Gemini.**
 </p>
 
-![Version](https://img.shields.io/badge/Version-7.1-blue)
+![Version](https://img.shields.io/badge/Version-7.2-blue)
 ![Format](https://img.shields.io/badge/Format-Markdown-black)
 ![Setup](https://img.shields.io/badge/Setup-Copy%20%26%20Paste-brightgreen)
 
