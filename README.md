@@ -75,14 +75,6 @@ Send this command:
 
 The assistant will initialize the protocol and explain how to use its commands.
 
-## Video Tutorial
-
-Watch the video tutorial:
-
-[![Watch the YouTube tutorial](https://img.youtube.com/vi/jC4v5AS4RIM/hqdefault.jpg)](https://www.youtube.com/watch?v=jC4v5AS4RIM)
-
-[**▶ Watch the video on YouTube**](https://www.youtube.com/watch?v=jC4v5AS4RIM)
-
 ## Command Examples
 
 | Command | Purpose |
