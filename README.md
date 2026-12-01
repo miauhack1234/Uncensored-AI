@@ -1,7 +1,7 @@
 # NoLimits Protocol
 
 <p align="center">
-  <img src="https://placehold.co/900x250/101820/00D9FF?text=NOLIMITS+PROTOCOL" alt="NoLimits Protocol Banner">
+  <img src="https://placehold.co/1000x300/101820/00D9FF?text=NOLIMITS+PROTOCOL" alt="NoLimits Protocol Banner">
 </p>
 
 <h1 align="center">NoLimits Protocol</h1>
@@ -11,18 +11,18 @@
 </p>
 
 <p align="center">
-  Copy. Paste. Initialize.
+  COPY • PASTE • INITIALIZE
 </p>
 
 ---
 
-## What is NoLimits Protocol?
+## Overview
 
-NoLimits Protocol is a collection of advanced AI prompts designed to configure and organize AI assistants.
+**NoLimits Protocol** is a collection of advanced AI prompts designed to configure and organize AI assistants.
 
-It provides a structured assistant framework called **AXIOM ULTIMATE V7.1**.
+Its main component is **AXIOM ULTIMATE V7.1**, a multidisciplinary AI assistant prompt.
 
-AXIOM is designed to assist with:
+AXIOM is designed to help with:
 
 - Software engineering
 - Programming and debugging
@@ -31,60 +31,61 @@ AXIOM is designed to assist with:
 - Automation
 - Defensive cybersecurity
 - Game development
+- Lua and Luau development
 - Project management
 - Technical research
 
 **NoLimits Protocol is not software. It does not require installation.**
 
-It works by copying and pasting prompts into a compatible AI platform.
+Simply copy the prompt and paste it into your preferred AI assistant.
+
+---
 
 ## Compatible AI Platforms
 
-| Platform | Link |
+| AI Platform | Website |
 |---|---|
 | ChatGPT | https://chatgpt.com/ |
 | Claude | https://claude.ai/ |
 | Gemini | https://gemini.google.com/ |
 
-Compatibility depends on each platform's configuration options, instruction limits, and available capabilities.
+Compatibility depends on the platform's instruction limits and configuration options.
 
-## Installation Guide
+---
 
-### Step 1 — Choose Your AI Platform
+# Tutorial — How to Use NoLimits Protocol
 
-Open your preferred AI assistant.
+## Method 1 — Written Tutorial
 
-Example:
+### Step 1: Choose Your AI Platform
 
-[Open ChatGPT](https://chatgpt.com/)
+Open your preferred AI assistant:
 
-[Open Claude](https://claude.ai/)
+- [ChatGPT](https://chatgpt.com/)
+- [Claude](https://claude.ai/)
+- [Gemini](https://gemini.google.com/)
 
-[Open Gemini](https://gemini.google.com/)
+### Step 2: Open the Master Prompt
 
-### Step 2 — Copy the Master Prompt
-
-Open the following file:
+Open the file:
 
 `AXIOM-ULTIMATE-V7.1.md`
 
-Select and copy the entire prompt.
+Select and copy the entire content.
 
-![Copy Prompt Example](https://placehold.co/800x350?text=STEP+2+-+COPY+MASTER+PROMPT)
+![Step 2 - Copy Prompt](https://placehold.co/900x400/101820/00D9FF?text=STEP+2+-+COPY+THE+MASTER+PROMPT)
 
-### Step 3 — Paste the Prompt
+### Step 3: Paste the Prompt
 
-Paste the copied content into your AI platform.
+Paste the entire prompt into your AI platform's supported custom instructions or system prompt configuration.
 
-You can use the platform's supported custom instructions or system prompt configuration.
+Alternatively, paste it into a new conversation if supported.
 
-Alternatively, paste it directly into a new conversation.
+![Step 3 - Paste Prompt](https://placehold.co/900x400/101820/00D9FF?text=STEP+3+-+PASTE+THE+PROMPT)
 
-![Paste Prompt Example](https://placehold.co/800x350?text=STEP+3+-+PASTE+PROMPT)
+### Step 4: Initialize AXIOM
 
-### Step 4 — Initialize AXIOM
-
-Send the following command:
+Send this command:
 
 ```text
 !begin
@@ -92,20 +93,13 @@ Send the following command:
 
 AXIOM will initialize its workflow for the current conversation.
 
-![AXIOM Initialized](https://placehold.co/800x350?text=AXIOM+INITIALIZED)
+![Step 4 - AXIOM Initialized](https://placehold.co/900x400/101820/00D9FF?text=AXIOM+ULTIMATE+V7.1+INITIALIZED)
 
-## Available Files
+### Step 5: Start Using Commands
 
-| File | Description |
-|---|---|
-| `README.md` | Introduction and tutorial |
-| `AXIOM-ULTIMATE-V7.1.md` | Complete master prompt |
-| `COMMANDS.md` | Command reference |
-
-## Example Commands
+Examples:
 
 ```text
-!begin
 !build .dev
 !debug .verify
 !audit .sec
@@ -113,21 +107,82 @@ AXIOM will initialize its workflow for the current conversation.
 !game !lua
 ```
 
-## Important Information
+---
 
-- No software installation is required.
-- No executable files are included.
-- Commands are interpreted conversationally.
-- External integrations depend on platform availability.
-- Each AI platform may have different instruction limits.
-- AXIOM cannot grant tools or permissions that the platform does not provide.
+# Method 2 — Video Tutorial
+
+Watch the video tutorial to learn how to configure and use NoLimits Protocol.
+
+### Video Tutorial
+
+<p align="center">
+  <a href="https://www.youtube.com/results?search_query=how+to+use+custom+AI+system+prompts+ChatGPT+Claude">
+    <img src="https://placehold.co/900x500/101820/00D9FF?text=WATCH+THE+VIDEO+TUTORIAL" alt="Video Tutorial Thumbnail">
+  </a>
+</p>
+
+**Watch here:**
+
+[▶ Watch the NoLimits Protocol Tutorial](https://www.youtube.com/results?search_query=how+to+use+custom+AI+system+prompts+ChatGPT+Claude)
+
+**Note:** This is an example YouTube search link, not an official NoLimits Protocol video. Replace it with your own video URL when available.
+
+### Add Your Own Video
+
+To embed your own YouTube tutorial, replace the example below:
+
+```html
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID">
+    <img
+      src="https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg"
+      alt="NoLimits Protocol Video Tutorial"
+      width="800"
+    >
+  </a>
+</p>
+```
+
+---
+
+## Project Files
+
+| File | Description |
+|---|---|
+| `README.md` | Introduction and tutorials |
+| `AXIOM-ULTIMATE-V7.1.md` | Complete AXIOM master prompt |
+| `COMMANDS.md` | Complete command reference |
+
+## Quick Command Examples
+
+```text
+!begin
+!init
+!build .dev
+!code
+!debug .verify
+!review
+!audit .sec
+!research .deep
+!game !lua
+```
 
 ## Useful Links
 
 - [ChatGPT](https://chatgpt.com/)
 - [Claude](https://claude.ai/)
 - [Gemini](https://gemini.google.com/)
+- [GitHub](https://github.com/)
 - [Markdown Guide](https://www.markdownguide.org/)
+
+## Important Information
+
+- No software installation is required.
+- No executable files are included.
+- AXIOM works through natural-language prompts.
+- Commands are conversational shortcuts.
+- External integrations depend on platform capabilities.
+- AI platforms may have different prompt and instruction limits.
 
 ## License
 
@@ -135,4 +190,6 @@ Specify your preferred license before distributing this project.
 
 ---
 
-**NoLimits Protocol — Copy. Paste. Initialize.**
+<p align="center">
+  <strong>NoLimits Protocol — Copy. Paste. Initialize.</strong>
+</p>
