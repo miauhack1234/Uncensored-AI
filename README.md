@@ -1,195 +1,119 @@
-# NoLimits Protocol
+# NoLimits-Protocol
 
-<p align="center">
-  <img src="https://placehold.co/1000x300/101820/00D9FF?text=NOLIMITS+PROTOCOL" alt="NoLimits Protocol Banner">
-</p>
+\<p align="center">   \<img src="[https://placehold.co/900x250/101820/00D9FF?text=NOLIMITS+PROTOCOL](https://placehold.co/900x250/101820/00D9FF?text=NOLIMITS+PROTOCOL)" alt="NoLimits Protocol banner"> \</p>
 
-<h1 align="center">NoLimits Protocol</h1>
+\<p align="center">   \*\*A universal AI master prompt for ChatGPT, Claude, and Gemini.\*\* \</p>
 
-<p align="center">
-  <strong>Universal AI Prompt Framework</strong>
-</p>
-
-<p align="center">
-  COPY • PASTE • INITIALIZE
-</p>
-
----
+\<p align="center">   \<img src="[https://img.shields.io/badge/Version-7.1-blue](https://img.shields.io/badge/Version-7.1-blue)" alt="Version 7.1">   \<img src="[https://img.shields.io/badge/Format-Markdown-black](https://img.shields.io/badge/Format-Markdown-black)" alt="Markdown">   \<img src="[https://img.shields.io/badge/Setup-Copy%20%26%20Paste-brightgreen](https://img.shields.io/badge/Setup-Copy%20%26%20Paste-brightgreen)" alt="Copy and paste"> \</p>
 
 ## Overview
 
-**NoLimits Protocol** is a collection of advanced AI prompts designed to configure and organize AI assistants.
+**NoLimits-Protocol** is a collection of carefully structured Markdown prompts designed to help you get more organized, capable, and consistent results from AI assistants.
 
-Its main component is **AXIOM ULTIMATE V7.1**, a multidisciplinary AI assistant prompt.
+It is compatible with:
 
-AXIOM is designed to help with:
+- [ChatGPT](https://chatgpt.com/)
+- [Claude](https://claude.ai/)
+- [Google Gemini](https://gemini.google.com/)
 
-- Software engineering
-- Programming and debugging
-- Artificial intelligence
-- Prompt engineering
-- Automation
-- Defensive cybersecurity
-- Game development
-- Lua and Luau development
-- Project management
-- Technical research
+No installation is required. No software needs to be downloaded. Simply copy the master prompt and paste it into your preferred AI assistant.
 
-**NoLimits Protocol is not software. It does not require installation.**
+## Features
 
-Simply copy the prompt and paste it into your preferred AI assistant.
+- Structured AI command system
+- Software development assistance
+- AI engineering and workflow design
+- Defensive security analysis
+- Game development assistance
+- Project planning and documentation
+- Multiple operating modes
+- Verification labels for uncertain information
+- Cross-platform prompt compatibility
 
----
+## Project Structure
 
-## Compatible AI Platforms
+```text
+NoLimits-Protocol/
+├── README.md
+├── AXIOM-ULTIMATE-V7.1.md
+└── COMMANDS.md
+```
 
-| AI Platform | Website |
-|---|---|
-| ChatGPT | https://chatgpt.com/ |
-| Claude | https://claude.ai/ |
-| Gemini | https://gemini.google.com/ |
+## Getting Started
 
-Compatibility depends on the platform's instruction limits and configuration options.
+### Step 1 — Open the master prompt
 
----
+Open `AXIOM-ULTIMATE-V7.1.md` in this repository.
 
-# Tutorial — How to Use NoLimits Protocol
+### Step 2 — Copy the prompt
 
-## Method 1 — Written Tutorial
+Copy the entire content of the file.
 
-### Step 1: Choose Your AI Platform
+### Step 3 — Open your AI assistant
 
-Open your preferred AI assistant:
+Choose one:
 
 - [ChatGPT](https://chatgpt.com/)
 - [Claude](https://claude.ai/)
 - [Gemini](https://gemini.google.com/)
 
-### Step 2: Open the Master Prompt
+### Step 4 — Paste the prompt
 
-Open the file:
+Paste the complete master prompt into a new conversation and send it.
 
-`AXIOM-ULTIMATE-V7.1.md`
+### Step 5 — Initialize the protocol
 
-Select and copy the entire content.
-
-![Step 2 - Copy Prompt](https://placehold.co/900x400/101820/00D9FF?text=STEP+2+-+COPY+THE+MASTER+PROMPT)
-
-### Step 3: Paste the Prompt
-
-Paste the entire prompt into your AI platform's supported custom instructions or system prompt configuration.
-
-Alternatively, paste it into a new conversation if supported.
-
-![Step 3 - Paste Prompt](https://placehold.co/900x400/101820/00D9FF?text=STEP+3+-+PASTE+THE+PROMPT)
-
-### Step 4: Initialize AXIOM
-
-Send this command:
+Once the prompt has been sent, type:
 
 ```text
 !begin
 ```
 
-AXIOM will initialize its workflow for the current conversation.
+The assistant will initialize the protocol and explain how to use its commands.
 
-![Step 4 - AXIOM Initialized](https://placehold.co/900x400/101820/00D9FF?text=AXIOM+ULTIMATE+V7.1+INITIALIZED)
+## Video Tutorial
 
-### Step 5: Start Using Commands
+Watch the video tutorial below to learn how to work with AI prompts.
 
-Examples:
+\<p align="center">
+&#x20; \<a href="[https://www.youtube.com/watch?v=jC4v5AS4RIM](https://www.youtube.com/watch?v=jC4v5AS4RIM)">
+&#x20;   \<img src="[https://img.youtube.com/vi/jC4v5AS4RIM/maxresdefault.jpg](https://img.youtube.com/vi/jC4v5AS4RIM/maxresdefault.jpg)" alt="Watch the YouTube tutorial" width="720">
+&#x20; \</a>
+\</p>
 
-```text
-!build .dev
-!debug .verify
-!audit .sec
-!research .deep
-!game !lua
-```
+\<p align="center">
+&#x20; \*\*[▶ Watch the video on YouTube]\([https://www.youtube.com/watch?v=jC4v5AS4RIM)\*\*](https://www.youtube.com/watch?v=jC4v5AS4RIM\)**)
+\</p>
 
----
+## Command Examples
 
-# Method 2 — Video Tutorial
+| Command         | Purpose                           |
+| --------------- | --------------------------------- |
+| `!begin`        | Initialize the protocol           |
+| `!help`         | Display help                      |
+| `!commands`     | List available commands           |
+| `!build`        | Plan or build a project           |
+| `!debug`        | Analyze and troubleshoot problems |
+| `!code`         | Generate or explain code          |
+| `!architecture` | Design a system architecture      |
+| `!review`       | Review a project or code          |
+| `!research`     | Organize research                 |
+| `!status`       | Display current status            |
 
-Watch the video tutorial to learn how to configure and use NoLimits Protocol.
+See [`COMMANDS.md`](COMMANDS.md) for the complete command reference.
 
-### Video Tutorial
+## Important Notes
 
-<p align="center">
-  <a href="https://www.youtube.com/results?search_query=how+to+use+custom+AI+system+prompts+ChatGPT+Claude">
-    <img src="https://placehold.co/900x500/101820/00D9FF?text=WATCH+THE+VIDEO+TUTORIAL" alt="Video Tutorial Thumbnail">
-  </a>
-</p>
+- NoLimits-Protocol is a prompt collection, not an executable application.
+- It does not install software or modify your device.
+- Commands are instructions interpreted by the AI assistant.
+- Results depend on the AI platform and model being used.
+- Some provider-specific commands may not be available on every platform.
 
-**Watch here:**
+## Disclaimer
 
-[▶ Watch the NoLimits Protocol Tutorial](https://www.youtube.com/results?search_query=how+to+use+custom+AI+system+prompts+ChatGPT+Claude)
-
-**Note:** This is an example YouTube search link, not an official NoLimits Protocol video. Replace it with your own video URL when available.
-
-### Add Your Own Video
-
-To embed your own YouTube tutorial, replace the example below:
-
-```html
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID">
-    <img
-      src="https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg"
-      alt="NoLimits Protocol Video Tutorial"
-      width="800"
-    >
-  </a>
-</p>
-```
-
----
-
-## Project Files
-
-| File | Description |
-|---|---|
-| `README.md` | Introduction and tutorials |
-| `AXIOM-ULTIMATE-V7.1.md` | Complete AXIOM master prompt |
-| `COMMANDS.md` | Complete command reference |
-
-## Quick Command Examples
-
-```text
-!begin
-!init
-!build .dev
-!code
-!debug .verify
-!review
-!audit .sec
-!research .deep
-!game !lua
-```
-
-## Useful Links
-
-- [ChatGPT](https://chatgpt.com/)
-- [Claude](https://claude.ai/)
-- [Gemini](https://gemini.google.com/)
-- [GitHub](https://github.com/)
-- [Markdown Guide](https://www.markdownguide.org/)
-
-## Important Information
-
-- No software installation is required.
-- No executable files are included.
-- AXIOM works through natural-language prompts.
-- Commands are conversational shortcuts.
-- External integrations depend on platform capabilities.
-- AI platforms may have different prompt and instruction limits.
+NoLimits-Protocol is an independent prompt project. It is not affiliated with, endorsed by, or officially connected to OpenAI, Anthropic, or Google.
 
 ## License
 
-Specify your preferred license before distributing this project.
-
----
-
-<p align="center">
-  <strong>NoLimits Protocol — Copy. Paste. Initialize.</strong>
-</p>
+Choose and add a license file if you intend to distribute or modify this project publicly.
