@@ -102,7 +102,3 @@ See [`COMMANDS.md`](COMMANDS.md) for the complete command reference.
 ## Disclaimer
 
 NoLimits-Protocol is an independent project. It is not affiliated with, endorsed by, or officially connected to OpenAI, Anthropic, or Google.
-
-## License
-
-Choose and add a license file if you intend to distribute or modify this project publicly.
