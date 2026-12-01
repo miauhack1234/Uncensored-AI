@@ -1,7 +1,7 @@
 # NoLimits-Protocol
 
 <p align="center">
-  **A universal AI master prompt for ChatGPT, Claude, and Gemini.**
+  A universal AI master prompt for ChatGPT, Claude, and Gemini.
 </p>
 
 ![Version](https://img.shields.io/badge/Version-7.1-blue)
