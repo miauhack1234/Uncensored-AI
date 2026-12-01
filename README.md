@@ -1,22 +1,26 @@
 # NoLimits-Protocol
 
-\<p align="center">   \<img src="[https://placehold.co/900x250/101820/00D9FF?text=NOLIMITS+PROTOCOL](https://placehold.co/900x250/101820/00D9FF?text=NOLIMITS+PROTOCOL)" alt="NoLimits Protocol banner"> \</p>
+<p align="center">
+  **A universal AI master prompt for ChatGPT, Claude, and Gemini.**
+</p>
 
-\<p align="center">   \*\*A universal AI master prompt for ChatGPT, Claude, and Gemini.\*\* \</p>
+![Version](https://img.shields.io/badge/Version-7.1-blue)
+![Format](https://img.shields.io/badge/Format-Markdown-black)
+![Setup](https://img.shields.io/badge/Setup-Copy%20%26%20Paste-brightgreen)
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Version-7.1-blue](https://img.shields.io/badge/Version-7.1-blue)" alt="Version 7.1">   \<img src="[https://img.shields.io/badge/Format-Markdown-black](https://img.shields.io/badge/Format-Markdown-black)" alt="Markdown">   \<img src="[https://img.shields.io/badge/Setup-Copy%20%26%20Paste-brightgreen](https://img.shields.io/badge/Setup-Copy%20%26%20Paste-brightgreen)" alt="Copy and paste"> \</p>
+---
 
 ## Overview
 
-**NoLimits-Protocol** is a collection of carefully structured Markdown prompts designed to help you get more organized, capable, and consistent results from AI assistants.
+**NoLimits-Protocol** is a collection of structured AI prompts designed to help you get more organized, capable, and consistent results from AI assistants.
 
-It is compatible with:
+Compatible with:
 
 - [ChatGPT](https://chatgpt.com/)
 - [Claude](https://claude.ai/)
 - [Google Gemini](https://gemini.google.com/)
 
-No installation is required. No software needs to be downloaded. Simply copy the master prompt and paste it into your preferred AI assistant.
+**No installation required.** Simply copy the master prompt, paste it into your AI assistant, and start using the commands.
 
 ## Features
 
@@ -43,7 +47,7 @@ NoLimits-Protocol/
 
 ### Step 1 — Open the master prompt
 
-Open `AXIOM-ULTIMATE-V7.1.md` in this repository.
+Open `AXIOM-ULTIMATE-V7.1.md`.
 
 ### Step 2 — Copy the prompt
 
@@ -51,7 +55,7 @@ Copy the entire content of the file.
 
 ### Step 3 — Open your AI assistant
 
-Choose one:
+Choose your preferred platform:
 
 - [ChatGPT](https://chatgpt.com/)
 - [Claude](https://claude.ai/)
@@ -61,9 +65,9 @@ Choose one:
 
 Paste the complete master prompt into a new conversation and send it.
 
-### Step 5 — Initialize the protocol
+### Step 5 — Start the protocol
 
-Once the prompt has been sent, type:
+Send this command:
 
 ```text
 !begin
@@ -73,32 +77,25 @@ The assistant will initialize the protocol and explain how to use its commands.
 
 ## Video Tutorial
 
-Watch the video tutorial below to learn how to work with AI prompts.
+Watch the video tutorial:
 
-\<p align="center">
-&#x20; \<a href="[https://www.youtube.com/watch?v=jC4v5AS4RIM](https://www.youtube.com/watch?v=jC4v5AS4RIM)">
-&#x20;   \<img src="[https://img.youtube.com/vi/jC4v5AS4RIM/maxresdefault.jpg](https://img.youtube.com/vi/jC4v5AS4RIM/maxresdefault.jpg)" alt="Watch the YouTube tutorial" width="720">
-&#x20; \</a>
-\</p>
+[![Watch the YouTube tutorial](https://img.youtube.com/vi/jC4v5AS4RIM/hqdefault.jpg)](https://www.youtube.com/watch?v=jC4v5AS4RIM)
 
-\<p align="center">
-&#x20; \*\*[▶ Watch the video on YouTube]\([https://www.youtube.com/watch?v=jC4v5AS4RIM)\*\*](https://www.youtube.com/watch?v=jC4v5AS4RIM\)**)
-\</p>
+[**▶ Watch the video on YouTube**](https://www.youtube.com/watch?v=jC4v5AS4RIM)
 
 ## Command Examples
 
-| Command         | Purpose                           |
-| --------------- | --------------------------------- |
-| `!begin`        | Initialize the protocol           |
-| `!help`         | Display help                      |
-| `!commands`     | List available commands           |
-| `!build`        | Plan or build a project           |
-| `!debug`        | Analyze and troubleshoot problems |
-| `!code`         | Generate or explain code          |
-| `!architecture` | Design a system architecture      |
-| `!review`       | Review a project or code          |
-| `!research`     | Organize research                 |
-| `!status`       | Display current status            |
+| Command | Purpose |
+|:---|:---|
+| `!begin` | Initialize the protocol |
+| `!help` | Display help |
+| `!commands` | List available commands |
+| `!build` | Plan or build a project |
+| `!debug` | Analyze and troubleshoot problems |
+| `!code` | Generate or explain code |
+| `!architecture` | Design a system architecture |
+| `!review` | Review a project or code |
+| `!status` | Display current status |
 
 See [`COMMANDS.md`](COMMANDS.md) for the complete command reference.
 
@@ -112,7 +109,7 @@ See [`COMMANDS.md`](COMMANDS.md) for the complete command reference.
 
 ## Disclaimer
 
-NoLimits-Protocol is an independent prompt project. It is not affiliated with, endorsed by, or officially connected to OpenAI, Anthropic, or Google.
+NoLimits-Protocol is an independent project. It is not affiliated with, endorsed by, or officially connected to OpenAI, Anthropic, or Google.
 
 ## License
 
