@@ -39,7 +39,7 @@ Compatible with:
 ```text
 NoLimits-Protocol/
 ├── README.md
-├── AXIOM-ULTIMATE-V7.1.md
+├── AXIOM-ULTIMATE-V7.1.AI.txt
 └── COMMANDS.md
 ```
 
@@ -47,7 +47,7 @@ NoLimits-Protocol/
 
 ### Step 1 — Open the master prompt
 
-Open `AXIOM-ULTIMATE-V7.1.md`.
+Open `AXIOM-ULTIMATE-V7.1.AI.txt`.
 
 ### Step 2 — Copy the prompt
 
